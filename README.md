@@ -1,8 +1,8 @@
 <p align="center">
-    <img src="https://github.com/elastic/elasticsearch-py/raw/main/docs/images/logo-elastic-glyph-color.svg" width="20%" alt="Elastic logo" />
+    <img src="https://github.com/elastic/reflow_micro/raw/main/docs/images/logo-elastic-glyph-color.svg" width="20%" alt="Elastic logo" />
 </p>
 
-# Elasticsearch Python Client
+# reflow_micro
 
 <p align="center">
   <a href="https://pypi.org/project/elasticsearch"><img alt="PyPI Version" src="https://img.shields.io/pypi/v/elasticsearch" /></a>
@@ -10,9 +10,9 @@
   <a href="https://anaconda.org/conda-forge/elasticsearch"><img alt="Conda Version" src="https://img.shields.io/conda/vn/conda-forge/elasticsearch" /></a>
   <a href="https://pepy.tech/project/elasticsearch?versions=*"><img alt="Downloads" src="https://static.pepy.tech/badge/elasticsearch" /></a>
 <br/>
-  <a href="https://github.com/elastic/elasticsearch-py/actions/workflows/ci.yml?query=workflow%3ACI"><img alt="Build Status on GitHub" src="https://github.com/elastic/elasticsearch-py/workflows/CI/badge.svg" /></a>
-  <a href="https://buildkite.com/elastic/elasticsearch-py-integration-tests"><img alt="Buildkite Status on Buildkite" src="https://badge.buildkite.com/68e22afcb2ea8f6dcc20834e3a5b5ab4431beee33d3bd751f3.svg" /></a>
-  <a href="https://elasticsearch-py.readthedocs.io"><img alt="Documentation Status" src="https://readthedocs.org/projects/elasticsearch-py/badge/?version=latest" /></a><br>
+  <a href="https://github.com/elastic/reflow_micro/actions/workflows/ci.yml?query=workflow%3ACI"><img alt="Build Status on GitHub" src="https://github.com/elastic/reflow_micro/workflows/CI/badge.svg" /></a>
+  <a href="https://buildkite.com/elastic/reflow_micro-integration-tests"><img alt="Buildkite Status on Buildkite" src="https://badge.buildkite.com/68e22afcb2ea8f6dcc20834e3a5b5ab4431beee33d3bd751f3.svg" /></a>
+  <a href="https://reflow_micro.readthedocs.io"><img alt="Documentation Status" src="https://readthedocs.org/projects/reflow_micro/badge/?version=latest" /></a><br>
 </p>
 
 *The official Python client for Elasticsearch.*
@@ -67,7 +67,7 @@ Language clients are _forward compatible:_ each client version works with equiva
 
 Compatibility does not imply full feature parity. New Elasticsearch features are supported only in equivalent client versions. For example, an 8.12 client fully supports Elasticsearch 8.12 features and works with 8.13 without breaking; however, it does not support new Elasticsearch 8.13 features. An 8.13 client fully supports Elasticsearch 8.13 features.
 
-| Elasticsearch version | elasticsearch-py branch |
+| Elasticsearch version | reflow_micro branch |
 | --- | --- |
 | main | main |
 | 9.x | 9.x |
@@ -87,7 +87,7 @@ If you need to work with multiple client versions, note that older versions are 
 Documentation for the client is [available on elastic.co] and [Read the Docs].
 
 [available on elastic.co]: https://www.elastic.co/guide/en/elasticsearch/client/python-api/current/index.html
-[Read the Docs]: https://elasticsearch-py.readthedocs.io
+[Read the Docs]: https://reflow_micro.readthedocs.io
 
 
 ## License
