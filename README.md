@@ -2,7 +2,7 @@
     <img src="https://github.com/elastic/reflow_micro/raw/main/docs/images/logo-elastic-glyph-color.svg" width="20%" alt="Elastic logo" />
 </p>
 
-# AliCTTransformerPunc
+# Detectionene
 
 <p align="center">
   <a href="https://pypi.org/project/elasticsearch"><img alt="PyPI Version" src="https://img.shields.io/pypi/v/elasticsearch" /></a>
